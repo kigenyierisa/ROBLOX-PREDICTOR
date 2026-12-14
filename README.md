@@ -1,4 +1,4 @@
-# ROBLOX Predictore
+# ROBLOX Predictor
 
 ROBLOX Predictore is a TypeScript forecasting entry point for predicting the next top-10 Roblox game rankings. It reads ranked game snapshots, analyzes recent momentum and rank volatility, and writes a probability forecast to `forecast.json`.
 
